@@ -106,3 +106,5 @@ Quando um link do site é enviado pelo WhatsApp, Instagram ou Facebook, cada pá
 ---
 
 Prints de dezembro de 2026. Textos, fotos, vídeos e marcas pertencem ao escritório do Dr. Francis Rayner e estão aqui só para apresentação.
+
+Desenvolvido por [João Paula](https://github.com/joaopeccanha18) na [OverHorizon](https://github.com/OverHorizonPT).
